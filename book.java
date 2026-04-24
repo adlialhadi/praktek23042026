@@ -1,0 +1,44 @@
+/*
+ * NAMA ADLI AL HADI
+ * NIM 2501081004
+ */
+package praktek23042026;
+
+/**
+ *
+ * @author adli al hadi
+ */
+public class book {
+    private  final String nama;
+    private  final Author Author;
+    private double price;
+    private int qty;
+    
+    book( String nama, Author Author, double price, int qty){
+        this.nama = nama;
+        this.Author = Author;
+        this.price = price;
+        this.qty = qty;
+    }
+    public String getNama(){
+        return nama;
+    }
+    public  Author getAuthor(){
+        return Author;
+    }
+    public double getPrice(){
+        return price;
+    }
+    public void setPrice(double price){
+        this.price = price;
+    }
+    public void setQty(int qty){
+        this.qty = qty;
+    }
+    public int getQty(){
+        return qty;
+    }
+    public String toString(){
+        return " ' " + nama + "' by "+ Author;
+    } 
+}
